@@ -5,6 +5,7 @@ import os
 import time
 import logging
 from PyQt6 import QtCore
+from PyQt6.QtCore import Qt
 from PyQt6.QtGui import QIcon, QPixmap
 from PyQt6.QtWidgets import *
 from PyQt6.QtWidgets import QHeaderView
@@ -38,7 +39,8 @@ class Ui_Form(QMainWindow):
         IMAGE_DIR = os.path.join(BASE_DIR, "images")
         
         self.termo = 0
-        pixmap = QPixmap(os.path.join(IMAGE_DIR, "3vetorzero.png"))
+        pixmap = QPixmap(os.path.join(IMAGE_DIR, "discover.png"))
+        pixmap_size = pixmap.scaled(200, 200, Qt.AspectRatioMode.KeepAspectRatio, Qt.TransformationMode.SmoothTransformation)
 
     
         self.setWindowTitle("Search Projects")
@@ -67,7 +69,7 @@ class Ui_Form(QMainWindow):
 
         self.logo = QLabel()
         self.logo.setGeometry(QtCore.QRect(20, 20, 150, 150))
-        self.logo.setPixmap(pixmap)
+        self.logo.setPixmap(pixmap_size)
         
         # Labels
         self.label = QLabel(resume)
