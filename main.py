@@ -77,7 +77,7 @@ class Ui_Form(QMainWindow):
         self.historico.setTextInteractionFlags(QtCore.Qt.TextInteractionFlag.LinksAccessibleByMouse)  # Permite clicar em links
         self.historico.linkActivated.connect(self.onHistoricoClicked)
         self.aviso = QLabel("📌 Para visualizar todos os projetos, digite '<b>***</b>' e pressione ENTER")
-        self.about = QLabel("© 2025 <b>Vetorzero/lobo</b>. Todos os direitos reservados.")
+        self.about = QLabel("© <b>Dante</b>")
 
         # Tabela
         self.tableWidget = QTableWidget()
